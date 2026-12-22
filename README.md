@@ -38,11 +38,18 @@ I study whether the order of retrieved documents and the placement of instructio
 - **Y-CERT · President, 2026** — I organize study groups on web security, reverse engineering, and binary exploitation.
 - **Training** — WhiteHat School, Cohort 3 · Hunting Master, Cohort 3
 
-## CTF & competitions
+## Competition results
 
-| Event | Contribution or result |
+| Event | Rank |
+| :--- | :--- |
+| AIBC 2026 | **7th place** |
+| 2026 강원 해킹방어대회 | **4th place** |
+| 2025 강원지역 해킹방어대회 | **4th place** |
+
+## CTF Challenge Author
+
+| Event | Challenge |
 | :--- | :--- |
 | 제1회 감자핵 | **Reversing** — I wrote a beginner challenge on XOR operations. |
 | 제2회 감자핵 | **Misc** — I designed a challenge where players used HxD to repair an image file’s header and footer, then read the recovered image’s metadata. |
 | MSG CTF | **Crypto** — I wrote `the-quiet-second`. |
-| 2025 강원지역 해킹방어대회 | **4th place** |
