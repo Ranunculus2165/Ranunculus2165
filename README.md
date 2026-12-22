@@ -40,7 +40,7 @@ Software Engineering student at **Yonsei University Mirae Campus**.
 - **Yonsei University Mirae Campus** — Department of Software Engineering
 - **WhiteHat School** — 3rd Cohort
 - **Hunting Master** — 3rd Cohort
-- **Y-CERT** — President (2026)
+- **Y-CERT** — Vice President (2025), President (2026)
   - 웹 해킹, 리버싱, 시스템 보안 스터디 운영
 
 ---
