@@ -11,7 +11,7 @@ Software Engineering student at **Yonsei University Mirae Campus**.
 현재는 학부 연구를 통해 AI 에이전트의 안전성과 취약점 검증, 퍼징 기법을 중심으로 공부하고 있습니다.
 
 [![GitHub: Ranunculus2165](https://img.shields.io/badge/GitHub-Ranunculus2165-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ranunculus2165) [![Blog: Velog](https://img.shields.io/badge/Blog-Velog-087F68?style=for-the-badge&logo=velog&logoColor=white)](https://velog.io/@chltkddud03/posts) [![Email: naver.com](https://img.shields.io/badge/Email-naver.com-0969DA?style=for-the-badge&logo=naver&logoColor=white)](mailto:ranunculus2165@naver.com)  
-[![Focus: AI Agent Security](https://img.shields.io/badge/Focus-AI%20Agent%20Security-6548B9?style=for-the-badge)](#research-interests) [![Security: Web | Systems | CTF](https://img.shields.io/badge/Security-Web%20%7C%20Systems%20%7C%20CTF-AC4712?style=for-the-badge)](#featured-projects)
+[![Focus: AI Agent Security](https://img.shields.io/badge/Focus-AI%20Agent%20Security-6548B9?style=for-the-badge)](#research-interests) [![Security: Web | Systems | CTF](https://img.shields.io/badge/Security-Web%20%7C%20Systems%20%7C%20CTF-AC4712?style=for-the-badge)](#projects)
 
 ---
 
@@ -45,7 +45,7 @@ Software Engineering student at **Yonsei University Mirae Campus**.
 
 ---
 
-## Featured Projects
+## Projects
 
 ### Pentesting Playground
 
@@ -63,6 +63,12 @@ Undergraduate Research
 
 - AI 에이전트의 안전성 및 취약점 검증을 위한 퍼징 기법 연구
 - 문서 검색 순서와 문서 내 지시문 배치가 AI 에이전트의 응답 및 도구 사용에 미치는 영향 평가
+
+### OpenAI Codex Security Research
+
+Hunting Master 3rd · Vulnerability Research
+
+- OpenAI Codex를 대상으로 취약점 탐색 및 보안 분석 활동 수행
 
 ### AWS Hackathon
 
