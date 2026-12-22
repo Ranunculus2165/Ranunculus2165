@@ -104,7 +104,7 @@ Team 27 · Kotlin
 - **제2회 감자핵** — Misc
   - HxD를 활용한 이미지 파일 복구 및 메타데이터 분석 문제 제작
 - **MSG CTF** — Crypto
-  - `the-quiet-second` 문제 제작
+  - `the-quiet-second` — ECDSA nonce 안전성, Hidden Number Problem (HNP), 격자 기반 암호 분석을 주제로 한 Crypto 문제 제작
 
 ### Community
 
