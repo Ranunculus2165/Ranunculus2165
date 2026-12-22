@@ -1,55 +1,112 @@
 ![woo.__.bee — Security Research](woobee-banner.jpg)
 
-Software Engineering student at **Yonsei University Mirae Campus** focused on AI agent security, fuzzing, and web and system security.
+# Hi, I'm WooBee 🐝
+
+### Offensive Security · Agentic AI Security · Vulnerability Research
+
+Software Engineering student at **Yonsei University Mirae Campus**.
+
+웹·시스템 보안과 취약점 분석에 관심을 두고 있으며, CTF 문제 제작과 보안 실습 플랫폼 개발을 통해 보안에 대한 이해를 넓히고 있습니다.
+
+현재는 학부 연구를 통해 AI 에이전트의 안전성과 취약점 검증, 퍼징 기법을 중심으로 공부하고 있습니다.
 
 [![GitHub: Ranunculus2165](https://img.shields.io/badge/GitHub-Ranunculus2165-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ranunculus2165) [![Blog: Velog](https://img.shields.io/badge/Blog-Velog-087F68?style=for-the-badge&logo=velog&logoColor=white)](https://velog.io/@chltkddud03/posts) [![Email: naver.com](https://img.shields.io/badge/Email-naver.com-0969DA?style=for-the-badge&logo=naver&logoColor=white)](mailto:ranunculus2165@naver.com)  
-[![Focus: AI Agent Security](https://img.shields.io/badge/Focus-AI%20Agent%20Security-6548B9?style=for-the-badge)](#research--presentations) [![Security: Web | Systems | CTF](https://img.shields.io/badge/Security-Web%20%7C%20Systems%20%7C%20CTF-AC4712?style=for-the-badge)](#selected-projects)
+[![Focus: AI Agent Security](https://img.shields.io/badge/Focus-AI%20Agent%20Security-6548B9?style=for-the-badge)](#research-interests) [![Security: Web | Systems | CTF](https://img.shields.io/badge/Security-Web%20%7C%20Systems%20%7C%20CTF-AC4712?style=for-the-badge)](#featured-projects)
 
-## About Me
+---
 
-I study how AI agents decide which instructions to trust when they read documents and use tools.
+## Research Interests
 
-- **Research** — First author and presenter of two conference papers on AI agent fuzzing and malware obfuscation.
-- **Leadership** — President of Y-CERT, Yonsei University’s cybersecurity club at Mirae Campus.
-- **Training** — WhiteHat School (3rd cohort) and Hunting Master (3rd cohort).
-- **CTF** — I write challenges in Reversing, Misc (file forensics), and Crypto.
+- Offensive Security & Vulnerability Research
+- Web & System Security
+- Agentic AI Security
+- Fuzzing & Security Evaluation
+- Malware Analysis & Obfuscation
 
-## Research & presentations
+---
 
-| Conference | Research topic | Format |
+## Technical Experience
+
+| Security | AI Security | CTF |
 | :--- | :--- | :--- |
-| 2026 한국지능시스템학회 춘계학술대회 | A survey of fuzzing methods for evaluating AI agent safety and security | Poster |
-| 2025 한국정보보호학회 동계학술대회 | A quantitative comparison of conventional and LLM-based malware obfuscation techniques | Oral presentation |
+| Web application security | AI agent security evaluation | Reversing |
+| System security | Fuzzing | Cryptography |
+| Mobile application security | Prompt injection & RAG security | Misc / File forensics (HxD) |
 
-## Selected projects
+---
 
-**Pentesting Playground · WhiteHat School, Cohort 3**  
-I helped build two of the team's four web training scenarios. One takes place on a message board in an isolated network, and the other follows a shopper through an online store with flawed access controls. I also built a mobile exercise on Android deep links.
+## Education & Experience
 
-[Network scenario](https://github.com/WHS-PentestingPlayground/Net_Robotics-infra) · [Shopping scenario](https://github.com/WHS-PentestingPlayground/WH_MALL)
+- **Yonsei University Mirae Campus** — Department of Software Engineering
+- **WhiteHat School** — 3rd Cohort
+- **Hunting Master** — 3rd Cohort
+- **Y-CERT** — President (2026)
+  - 웹 해킹, 리버싱, 시스템 보안 스터디 운영
 
-**AI agent security · Undergraduate research**  
-I study whether the order of retrieved documents and the placement of instructions within them affect how an AI agent responds. I'm particularly interested in whether those responses lead to unintended tool use.
+---
 
-**Other work** · [AWS Hackathon — Team 27](https://github.com/namd0ng/team27-aws-hackathon) · Kotlin
+## Featured Projects
 
-## Community & training
+### Pentesting Playground
 
-- **Y-CERT · President, 2026** — I organize study groups on web security, reverse engineering, and binary exploitation.
-- **Training** — WhiteHat School, Cohort 3 · Hunting Master, Cohort 3
+WhiteHat School 3rd · Team Project
 
-## Competition results
+- 전체 웹 보안 실습 시나리오 4개 중 2개 제작에 참여
+- 망분리 환경과 쇼핑몰을 주제로 보안 교육 시나리오 제작
+- Android 딥링크 관련 모바일 보안 실습 문제 제작
 
-| Event | Rank |
-| :--- | :--- |
-| AIBC 2026 | **7th place** |
-| 2026 강원 해킹방어대회 | **4th place** |
-| 2025 강원지역 해킹방어대회 | **4th place** |
+[Network Scenario](https://github.com/WHS-PentestingPlayground/Net_Robotics-infra) · [Shopping Scenario](https://github.com/WHS-PentestingPlayground/WH_MALL)
 
-## CTF Challenge Author
+### Agentic AI Security Research
 
-| Event | Challenge |
-| :--- | :--- |
-| 제1회 감자핵 | **Reversing** — I wrote a beginner challenge on XOR operations. |
-| 제2회 감자핵 | **Misc** — I designed a challenge where players used HxD to repair an image file’s header and footer, then read the recovered image’s metadata. |
-| MSG CTF | **Crypto** — I wrote `the-quiet-second`. |
+Undergraduate Research
+
+- AI 에이전트의 안전성 및 취약점 검증을 위한 퍼징 기법 연구
+- 문서 검색 순서와 문서 내 지시문 배치가 AI 에이전트의 응답 및 도구 사용에 미치는 영향 평가
+
+### AWS Hackathon
+
+Team 27 · Kotlin
+
+- [Team Project](https://github.com/namd0ng/team27-aws-hackathon)
+
+---
+
+## Competition Results
+
+- **2026 AIBC** — 7th Place
+- **2026 강원 해킹방어대회** — 4th Place
+- **2025 강원지역 해킹방어대회** — 4th Place
+
+---
+
+## Activities
+
+### Publications & Presentations
+
+- **2026 한국지능시스템학회 춘계학술대회**
+  - 에이전트 AI의 안전성 및 취약점 검증을 위한 퍼징 기법 동향
+  - First Author · Poster Presentation
+- **2025 한국정보보호학회 동계학술대회**
+  - 기존 난독화 및 LLM 기반 악성코드 난독화 기법의 정량적 성능 평가
+  - First Author · Oral Presentation
+
+### CTF Challenge Author
+
+- **제1회 감자핵** — Reversing
+  - XOR 연산 기반 기초 문제 제작
+- **제2회 감자핵** — Misc
+  - HxD를 활용한 이미지 파일 복구 및 메타데이터 분석 문제 제작
+- **MSG CTF** — Crypto
+  - `the-quiet-second` 문제 제작
+
+### Community
+
+- **Y-CERT** — Yonsei University Mirae Campus Cybersecurity Club
+
+---
+
+## Contact
+
+- Email — [ranunculus2165@naver.com](mailto:ranunculus2165@naver.com)
+- Blog — [Velog](https://velog.io/@chltkddud03/posts)
