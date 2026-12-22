@@ -55,8 +55,6 @@ WhiteHat School 3rd · Team Project
 - 망분리 환경과 쇼핑몰을 주제로 보안 교육 시나리오 제작
 - Android 딥링크 관련 모바일 보안 실습 문제 제작
 
-[Network Scenario](https://github.com/WHS-PentestingPlayground/Net_Robotics-infra) · [Shopping Scenario](https://github.com/WHS-PentestingPlayground/WH_MALL)
-
 ### Agentic AI Security Research
 
 Undergraduate Research
@@ -72,10 +70,9 @@ Hunting Master 3rd · Vulnerability Research
 
 ### AlcoLook — Multi-Sensor Alcohol Assessment App
 
-AWS Hackathon · Team 27 · Kotlin
+AWS Hackathon
 
 - 3가지 센서 데이터를 활용해 음주 상태를 종합적으로 분석하는 Android 애플리케이션
-- [Team Project](https://github.com/namd0ng/team27-aws-hackathon)
 
 ---
 
