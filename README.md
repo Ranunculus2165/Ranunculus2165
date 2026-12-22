@@ -1,14 +1,20 @@
 ![woo.__.bee — Security Research](woobee-banner.jpg)
 
-**연세대학교 미래캠퍼스 소프트웨어학부** · [ranunculus2165@naver.com](mailto:ranunculus2165@naver.com)
+Software Engineering student at **Yonsei University Mirae Campus** focused on AI agent security, fuzzing, and web and system security.
 
-I research **AI agent security**. My current question is how an agent decides which instructions to trust when it reads documents and uses tools.
+[![GitHub: Ranunculus2165](https://img.shields.io/badge/GitHub-Ranunculus2165-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ranunculus2165) [![Blog: Velog](https://img.shields.io/badge/Blog-Velog-087F68?style=for-the-badge&logo=velog&logoColor=white)](https://velog.io/@chltkddud03/posts) [![Email: naver.com](https://img.shields.io/badge/Email-naver.com-0969DA?style=for-the-badge&logo=naver&logoColor=white)](mailto:ranunculus2165@naver.com)  
+[![Focus: AI Agent Security](https://img.shields.io/badge/Focus-AI%20Agent%20Security-6548B9?style=for-the-badge)](#research--presentations) [![Security: Web | Systems | CTF](https://img.shields.io/badge/Security-Web%20%7C%20Systems%20%7C%20CTF-AC4712?style=for-the-badge)](#selected-projects)
 
-I also write CTF challenges and lead **Y-CERT**, our campus security club.
+## About Me
+
+I study how AI agents decide which instructions to trust when they read documents and use tools. I also turn web and system security concepts into hands-on CTF challenges.
+
+- **Research** — First author and presenter of two conference papers on AI agent fuzzing and malware obfuscation.
+- **Leadership** — President of Y-CERT, Yonsei University’s cybersecurity club at Mirae Campus.
+- **Training** — WhiteHat School (3rd cohort) and Hunting Master (3rd cohort).
+- **CTF** — Challenge author in reverse engineering, file forensics, and miscellaneous categories.
 
 ## Research & presentations
-
-I presented both papers as first author.
 
 | Conference | Research topic | Format |
 | :--- | :--- | :--- |
