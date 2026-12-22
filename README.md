@@ -7,12 +7,12 @@ Software Engineering student at **Yonsei University Mirae Campus** focused on AI
 
 ## About Me
 
-I study how AI agents decide which instructions to trust when they read documents and use tools. I also turn web and system security concepts into hands-on CTF challenges.
+I study how AI agents decide which instructions to trust when they read documents and use tools.
 
 - **Research** — First author and presenter of two conference papers on AI agent fuzzing and malware obfuscation.
 - **Leadership** — President of Y-CERT, Yonsei University’s cybersecurity club at Mirae Campus.
 - **Training** — WhiteHat School (3rd cohort) and Hunting Master (3rd cohort).
-- **CTF** — Challenge author in reverse engineering, file forensics, and miscellaneous categories.
+- **CTF** — I write challenges in Reversing, Misc (file forensics), and Crypto.
 
 ## Research & presentations
 
@@ -42,7 +42,7 @@ I study whether the order of retrieved documents and the placement of instructio
 
 | Event | Contribution or result |
 | :--- | :--- |
-| 강원권 대학연합 CTF | Wrote a reverse engineering challenge |
-| 제2회 감자핵 | Created challenges in the Misc and file forensics categories |
-| MSG CTF | Helped organize the competition |
+| 제1회 감자핵 | **Reversing** — I wrote a beginner challenge on XOR operations. |
+| 제2회 감자핵 | **Misc** — I designed a challenge where players used HxD to repair an image file’s header and footer, then read the recovered image’s metadata. |
+| MSG CTF | **Crypto** — I wrote `the-quiet-second`. |
 | 2025 강원지역 해킹방어대회 | **4th place** |
