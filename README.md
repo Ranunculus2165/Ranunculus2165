@@ -70,10 +70,11 @@ Hunting Master 3rd · Vulnerability Research
 
 - OpenAI Codex를 대상으로 취약점 탐색 및 보안 분석 활동 수행
 
-### AWS Hackathon
+### AlcoLook — Multi-Sensor Alcohol Assessment App
 
-Team 27 · Kotlin
+AWS Hackathon · Team 27 · Kotlin
 
+- 3가지 센서 데이터를 활용해 음주 상태를 종합적으로 분석하는 Android 애플리케이션
 - [Team Project](https://github.com/namd0ng/team27-aws-hackathon)
 
 ---
